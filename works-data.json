@@ -1,0 +1,230 @@
+{
+  "_comment": "Дисциплины и работы с заполненными ссылками. Обновляется import_from_excel.py",
+  "courses": {
+    "1course": {
+      "title": "1 курс",
+      "disciplines": [
+        {
+          "title": "Информатика",
+          "icon": "informatics",
+          "works": []
+        },
+        {
+          "title": "Информационные технологии",
+          "icon": "it",
+          "works": []
+        },
+        {
+          "title": "Основы компьютерной алгебры",
+          "icon": "algebra",
+          "works": []
+        },
+        {
+          "title": "Программирование",
+          "icon": "programming",
+          "works": []
+        }
+      ]
+    },
+    "2course": {
+      "title": "2 курс",
+      "disciplines": [
+        {
+          "title": "Пакет прикладных программ для статистической обработки и анализа данных",
+          "icon": "stats",
+          "works": []
+        },
+        {
+          "title": "Программирование",
+          "icon": "programming",
+          "works": []
+        },
+        {
+          "title": "Технологии компьютерного моделирования",
+          "icon": "modeling",
+          "works": []
+        },
+        {
+          "title": "Анализ данных и основы Data Science",
+          "icon": "datascience",
+          "works": []
+        },
+        {
+          "title": "Базы Данных",
+          "icon": "database",
+          "works": []
+        },
+        {
+          "title": "Вычислительная техника",
+          "icon": "hardware",
+          "works": []
+        },
+        {
+          "title": "Компьютерный практикум",
+          "icon": "practice",
+          "works": []
+        },
+        {
+          "title": "Операционные системы",
+          "icon": "os",
+          "works": []
+        }
+      ]
+    },
+    "3course": {
+      "title": "3 курс",
+      "disciplines": [
+        {
+          "title": "IT-менеджмент",
+          "icon": "management",
+          "works": []
+        },
+        {
+          "title": "Компьютерная графика",
+          "icon": "graphics",
+          "works": []
+        },
+        {
+          "title": "Основы бизнес-информатики",
+          "icon": "business",
+          "works": []
+        },
+        {
+          "title": "Прикладные информационные технологии",
+          "icon": "applied",
+          "works": []
+        },
+        {
+          "title": "ТТПП",
+          "icon": "docs",
+          "works": []
+        },
+        {
+          "title": "Инженерная графика",
+          "icon": "engineering",
+          "works": []
+        },
+        {
+          "title": "Информационные технологии и системы бизнес-аналитики",
+          "icon": "analytics",
+          "works": []
+        },
+        {
+          "title": "Математическое машинное обучение",
+          "icon": "ml",
+          "works": []
+        },
+        {
+          "title": "Основы машинного обучения",
+          "icon": "ml",
+          "works": []
+        },
+        {
+          "title": "Программирование Python",
+          "icon": "programming",
+          "works": []
+        },
+        {
+          "title": "Защита Информации",
+          "icon": "security",
+          "works": []
+        }
+      ]
+    },
+    "4course": {
+      "title": "4 курс",
+      "disciplines": [
+        {
+          "title": "IT-рекрутмент",
+          "icon": "hr",
+          "works": []
+        },
+        {
+          "title": "Информационные технологии оценки персонала",
+          "icon": "evaluation",
+          "works": []
+        },
+        {
+          "title": "Мировые информационные ресурсы и цифровые библиотеки",
+          "icon": "library",
+          "works": []
+        },
+        {
+          "title": "Научно-исследовательский проект",
+          "icon": "research",
+          "works": []
+        },
+        {
+          "title": "Социальные и профессиональные вопросы информатики и ИТ",
+          "icon": "social",
+          "works": []
+        },
+        {
+          "title": "Программирование Python",
+          "icon": "programming",
+          "works": []
+        },
+        {
+          "title": "Языки написания спецификаций",
+          "icon": "specs",
+          "works": []
+        }
+      ]
+    }
+  },
+  "practice": [
+    {
+      "badge": "Учебная",
+      "title": "Учебная (эксплуатационная)",
+      "icon_class": "practice-study",
+      "icon": "practice_study",
+      "cloud_url": "https://git.herzen.spb.ru/1142868/practice"
+    },
+    {
+      "badge": "Учебная",
+      "title": "Учебная (технологическая (проектно-технологическая))",
+      "icon_class": "practice-tech",
+      "icon": "practice_tech",
+      "cloud_url": "https://github.com/m3smerized/practice2"
+    },
+    {
+      "badge": "Производственная",
+      "title": "Производственная (технологическая (проектно-технологическая))",
+      "icon_class": "practice-prod",
+      "icon": "practice_prod",
+      "cloud_url": "https://github.com/m3smerized/pract3kurs"
+    },
+    {
+      "badge": "Производственная",
+      "title": "Производственная (научно-исследовательская работа)",
+      "icon_class": "practice-nir",
+      "icon": "practice_nir",
+      "cloud_url": "https://github.com/m3smerized/pract7"
+    },
+    {
+      "badge": "Производственная",
+      "title": "Производственная (преддипломная)",
+      "icon_class": "practice-diploma",
+      "icon": "practice_diploma",
+      "cloud_url": "https://github.com/m3smerized/practdipIlya"
+    }
+  ],
+  "kursovye": [
+    {
+      "title": "Исследование преломления света в разных средах с использованием информационных технологий",
+      "cloud_url": "https://docs.google.com/document/d/18SalGyQA7q6dZ3u2Al8RzxlJ0RF_B2Sw/edit?usp=sharing&ouid=116034950503447985781&rtpof=true&sd=true"
+    },
+    {
+      "title": "Численное моделирование в электронных таблицах",
+      "cloud_url": "https://docs.google.com/document/d/1WleJphUl_6XJLuVVmZc8rZjFBCdEnIzR/edit?usp=sharing&ouid=116034950503447985781&rtpof=true&sd=true"
+    },
+    {
+      "title": "Корреляционный анализ факторов академической успеваемости студентов в KNIME",
+      "cloud_url": "https://docs.google.com/document/d/1iNjNaKvBlz56O6DYzD-uiQ4sFcrVq-7e/edit?usp=sharing&ouid=116034950503447985781&rtpof=true&sd=true"
+    },
+    {
+      "title": "Разработка веб-портфолио программиста с использованием GitHub Pages",
+      "cloud_url": "https://drive.google.com/file/d/1tA5_KOHsNZVFwQf69r3n6Z8asUc8m4sR/view?usp=sharing"
+    }
+  ]
+}
